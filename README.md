@@ -1,2 +1,1 @@
-# Game
-To create game for offline for Android 
+#create your idea ,make app ,use your idea 
